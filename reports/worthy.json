@@ -1,0 +1,302 @@
+{
+  "site": "https://bambu.tukang.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/46/",
+      "score": 85
+    },
+    {
+      "url": "/berita/page/47/",
+      "score": 85
+    },
+    {
+      "url": "/category/amfiteater/",
+      "score": 85
+    },
+    {
+      "url": "/category/amfiteater/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/amfiteater/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/asrama/",
+      "score": 85
+    },
+    {
+      "url": "/category/asrama/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/asrama/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/balai-desa/",
+      "score": 85
+    },
+    {
+      "url": "/category/balai-desa/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/balai-desa/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/furnitur/",
+      "score": 85
+    },
+    {
+      "url": "/category/furnitur/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/furnitur/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/galeri-seni/",
+      "score": 85
+    },
+    {
+      "url": "/category/galeri-seni/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/galeri-seni/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/gardu-pandang/",
+      "score": 85
+    },
+    {
+      "url": "/category/gardu-pandang/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/gardu-pandang/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/gazebo/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/gedung-pertemuan/",
+      "score": 85
+    },
+    {
+      "url": "/category/gedung-pertemuan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/gedung-pertemuan/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/jembatan/",
+      "score": 85
+    },
+    {
+      "url": "/category/jembatan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/jembatan/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/kandang/",
+      "score": 85
+    },
+    {
+      "url": "/category/kandang/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/kandang/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/masjid-mushola/",
+      "score": 85
+    },
+    {
+      "url": "/category/masjid-mushola/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/masjid-mushola/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/pagar/",
+      "score": 85
+    },
+    {
+      "url": "/category/pagar/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pagar/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/perpustakaan/",
+      "score": 85
+    },
+    {
+      "url": "/category/perpustakaan/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/perpustakaan/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/pondok-wisata/",
+      "score": 85
+    },
+    {
+      "url": "/category/pondok-wisata/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/pondok-wisata/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/resor-villa/",
+      "score": 85
+    },
+    {
+      "url": "/category/resor-villa/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/resor-villa/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/restoran/",
+      "score": 85
+    },
+    {
+      "url": "/category/restoran/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/restoran/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/rumah/",
+      "score": 85
+    },
+    {
+      "url": "/category/rumah/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/rumah/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/taman-bermain/",
+      "score": 85
+    },
+    {
+      "url": "/category/taman-bermain/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/taman-bermain/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/toilet-umum/",
+      "score": 85
+    },
+    {
+      "url": "/category/toilet-umum/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/toilet-umum/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/category/warung-kios/",
+      "score": 85
+    },
+    {
+      "url": "/category/warung-kios/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/category/warung-kios/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/dekoratif/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/lampu-hias/",
+      "score": 94
+    },
+    {
+      "url": "/furnitur/rak/",
+      "score": 90
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 87
+    },
+    {
+      "url": "/masjid-mushola/",
+      "score": 94
+    },
+    {
+      "url": "/pagar/",
+      "score": 90
+    },
+    {
+      "url": "/tempat-penampungan-darurat/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    },
+    {
+      "url": "/warung/",
+      "score": 90
+    }
+  ]
+}
